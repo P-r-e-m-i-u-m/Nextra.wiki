@@ -1,6 +1,6 @@
 # Performance Guide
 
-> Last updated: 2026-05-04
+> Last updated: 2026-05-11
 
 ## Database Optimization
 
