@@ -1,6 +1,6 @@
 # Deployment Guide
 
-> Last updated: 2026-05-19
+> Last updated: 2026-05-26
 
 ## Environment Variables
 ```bash
