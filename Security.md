@@ -1,6 +1,6 @@
 # Security Policy
 
-> Last updated: 2026-06-21
+> Last updated: 2026-06-28
 
 ## Supported Versions
 
