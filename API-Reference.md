@@ -1,6 +1,6 @@
 # API Reference
 
-> Last updated: 2026-07-15
+> Last updated: 2026-07-22
 
 ## Authentication
 
