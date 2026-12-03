@@ -1,6 +1,6 @@
 # Architecture
 
-> Last updated: 2026-11-26
+> Last updated: 2026-12-03
 
 ## System Design
 
