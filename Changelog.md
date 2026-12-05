@@ -1,6 +1,6 @@
 # Changelog
 
-> Last updated: 2026-11-28
+> Last updated: 2026-12-05
 
 ## [Unreleased]
 
