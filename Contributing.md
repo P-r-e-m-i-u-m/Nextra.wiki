@@ -1,6 +1,6 @@
 # Contributing
 
-> Last updated: 2026-12-04
+> Last updated: 2026-12-11
 
 ## Getting Started
 
